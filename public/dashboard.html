@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - Platform Technology</title>
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <script type="module" src="js/dashboards.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="logo">
+      <i class="fas fa-user-graduate"></i>
+      <h2>Platform<br />Technology</h2>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="dashboard.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="rocky-gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+        <li><a href="lab.html"><i class="fas fa-images"></i> Laboratory</a></li>
+        <li><a href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+      </ul>
+    </nav>
+    <div class="user-info">
+      <img id="userPhoto" src="images/default-avatar.png" alt="User Photo" />
+      <p id="userName">Loading...</p>
+      <button id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</button>
+    </div>
+  </aside>
+
+  <!-- Mobile Menu -->
+  <div class="menu-btn" id="menuBtn"><i class="fas fa-bars"></i></div>
+
+  <!-- Main Content -->
+  <main class="content">
+    <section class="welcome-card">
+      <h1>Welcome to Platform Technology</h1>
+      <p>
+        A <b>technology platform</b> is a structure on which users build or run
+        successful business applications. It acts as a building block for extending
+        and developing an application, driving innovation, and fostering growth.
+      </p>
+      <a class="btn" href="types.html">View Types</a>
+    </section>
+
+    <section class="info-card">
+      <h2>What is a Technology Platform?</h2>
+      <p>
+        Every technology platform is run by a platform owner. For example, if you are using
+        a third-party solution like the SAP Business Technology Platform, SAP is the owner.
+      </p>
+      <p>
+        <b>Technology platforms</b> provide business solutions, improve speed, productivity,
+        and service delivery. Modern platforms also integrate analytics, AI, ML, and IoT.
+      </p>
+      <img src="images/PT.jpg" alt="Technology Platform" class="main-img" />
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,193 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body, html {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(135deg, violet, blue);
+  color: rgb(61, 11, 90);
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Aside Layout */
+.aside {
+  flex: 1;
+  background: rgb(255, 255, 255);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.aside .logo {
+  width:80%;
+  margin-bottom: 1rem;
+  border-radius: 2%;
+}
+
+.aside h2 {
+  margin-bottom: 0.5rem;
+}
+
+/* Main Layout */
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-box {
+  background: rgb(255, 255, 255);
+  padding: 2rem;
+  border-radius: 1rem;
+  text-align: center;
+  width: 90%;
+  max-width: 350px;
+}
+
+.form-box h1 {
+  margin-bottom: 1rem;
+}
+
+.card {
+  background: #fff;
+  color: #272727;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+#googleSignIn {
+  background: linear-gradient(45deg, purple, blueviolet);
+  border: none;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+#googleSignIn:hover {
+  background: linear-gradient(45deg, blueviolet, purple);
+}
+
+/* Dashboard */
+.dashboard {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+#logoutBtn {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background: purple;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.card h1 {
+  margin-bottom: 10px;
+  color: #6a11cb;
+}
+
+button {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  border: none;
+  color: #fff;
+  margin-top: 10px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.p{
+    margin-bottom: 30px;
+}
+
+
+/* 📱 Mobile Responsive */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+  .aside {
+    flex: none;
+    padding: 1rem;
+  }
+}
+
+/* Terms Section */
+.terms {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.terms a {
+  color: #38003f;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Modal */
+.modal {
+  display: none; 
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%; 
+  height: 100%; 
+  background-color: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  color: black;
+  padding: 2rem;
+  border-radius: 10px;
+  max-width: 500px;
+  width: 90%;
+  text-align: left;
+  position: relative;
+}
+
+.modal-content h2 {
+  margin-bottom: 1rem;
+}
+
+.modal .close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: black;
+  cursor: pointer;
+}
+

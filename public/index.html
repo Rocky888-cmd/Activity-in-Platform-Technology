@@ -1,0 +1,58 @@
+<!mobile html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Platform Technology - Login</title>
+  <link rel="stylesheet" href="css/index-styles.css">
+  <script type="module" src="js/index-script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Aside for logo & info -->
+    <aside class="aside">
+      <div class="branding">
+        <img src="images/gb.jpg" alt="UEP Logo" class="logo">
+        <h2>PLATFORM TECHNOLOGY</h2>
+        <p>Under SL. Ms. Kristel<br>UEP College of Science</p>
+      </div>
+    </aside>
+
+    <!-- Main Google Sign-In -->
+    <main class="main">
+      <div class="form-box">
+        <h1>Welcome 👋</h1>
+        <p>Sign in to continue</p>
+
+        <button id="googleSignInBtn">Sign in with Google</button>
+
+        <!-- Terms and Agreement -->
+        <div class="terms">
+          <input type="checkbox" id="agreeTerms">
+          <label for="agreeTerms">
+            I agree to the 
+            <a href="#" id="showTerms">Terms & Agreement</a>
+          </label>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Modal for Terms -->
+  <div id="termsModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Terms and Agreement</h2>
+      <p>
+        This system is created for <b>educational purposes only</b> under the subject 
+        <b>Platform Technologies (Laboratory 4)</b> at UEP College of Science. <br><br>
+        - This project is <b>not intended for public use</b>.<br>
+        - All data is stored in a secure Firebase database with strong security features.<br>
+        - We do <b>not collect sensitive data or personal information</b>.<br>
+        - The purpose of this project is purely for academic demonstration.<br><br>
+        By using this system, you acknowledge and agree to these terms.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

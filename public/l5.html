@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PLATFORM TECHNOLOGY | LABORATORY 1</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f9;
+      color: #2c3e50;
+    }
+
+    .heading {
+      text-align: center;
+      padding: 30px 15px;
+      background: #34495e;
+      color: white;
+    }
+
+    .heading h3 {
+      font-size: 26px;
+      margin: 0;
+      letter-spacing: 1px;
+    }
+
+    .gallery-container {
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      width: 100%;
+      max-width: 900px;
+    }
+
+    .gallery-item {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-bottom: 2px solid #ecf0f1;
+    }
+
+    .caption {
+      padding: 15px;
+      font-size: 16px;
+      font-weight: bold;
+      color: #2c3e50;
+      background: #ecf0f1;
+    }
+
+    .back-btn {
+      display: block;
+      margin: 30px auto;
+      padding: 12px 25px;
+      background: #1abc9c;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+      text-align: center;
+      max-width: 150px;
+    }
+
+    .back-btn:hover {
+      background: #16a085;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Page Title -->
+  <section class="heading">
+    <h3>LABORATORY 1</h3>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery-container">
+    <div class="gallery">
+      <div class="gallery-item">
+        <img src="images/profile.png" alt="Contact Page">
+        <div class="caption">CONTACT PAGE</div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/info.png" alt="Personal Information">
+        <div class="caption">PERSONAL INFORMATION</div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/portfolio.png" alt="Gallery">
+        <div class="caption">GALLERY</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Back Button -->
+  <a class="back-btn" href="rocky-gallery.html"><i class="fas fa-arrow-left"></i> BACK</a>
+
+</body>
+</html>

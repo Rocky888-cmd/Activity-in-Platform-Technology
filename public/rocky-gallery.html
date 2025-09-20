@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rocky Malobago | Gallery & Awards</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", sans-serif;
+            background: linear-gradient(135deg, #1a0033, #002f6c);
+            color: #fff;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 30px;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(6px);
+        }
+
+        .header .logo {
+            font-size: 20px;
+            font-weight: bold;
+            text-decoration: none;
+            color: #00c4cc;
+        }
+
+        .header nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header nav ul li a {
+            text-decoration: none;
+            color: #ddd;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .header nav ul li a:hover {
+            color: #9336fd;
+        }
+
+        .heading {
+            text-align: center;
+            padding: 40px 20px 20px;
+        }
+
+        .heading h3 {
+            font-size: 28px;
+            color: #00c4cc;
+            margin: 0;
+        }
+
+        .heading p {
+            margin-top: 8px;
+            color: #bbb;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            padding: 40px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s;
+            color: #333;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 18px;
+            text-align: center;
+        }
+
+        .card-content h3 {
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: #1a0033;
+        }
+
+        .card-content p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 8px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 14px;
+            border-radius: 6px;
+            background: linear-gradient(90deg, #9336fd, #00c4cc);
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            opacity: 0.85;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <a href="dashboard.html" class="logo"><i class="fas fa-user-graduate"></i> Rocky B. Malobago</a>
+        <nav>
+            <ul>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="dashboard.html">Home</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="heading">
+        <h3>🏆 Certificates & Awards</h3>
+        <p>A showcase of my achievements and milestones</p>
+    </section>
+
+    <section class="gallery">
+
+        <!-- TESDA Certificates -->
+        <div class="card">
+            <img src="images/CHS.jpg" alt="NC II Certificate">
+            <div class="card-content">
+                <h3>TESDA NC II - Computer Servicing</h3>
+                <p>Certified in hardware/software troubleshooting, repair, and servicing.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/driving.jpg" alt="Driver NC II">
+            <div class="card-content">
+                <h3>TESDA NC II - Driver</h3>
+                <p>Professional driver certification covering safety and transport compliance.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/nciii.jpg" alt="NC III Driving">
+            <div class="card-content">
+                <h3>TESDA NC III - Driving</h3>
+                <p>Advanced driving certification for heavy and specialized vehicles.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/heavy.jpg" alt="Heavy Equipment Operator">
+            <div class="card-content">
+                <h3>Heavy Equipment Operator</h3>
+                <p>Qualified to operate and maintain construction-grade heavy machinery.</p>
+            </div>
+        </div>
+
+        <!-- TESDA - Pipe Servicing -->
+        <div class="card">
+            <img src="images/plumbing.jpg" alt="TESDA Pipe Servicing">
+            <div class="card-content">
+                <h3>TESDA Certificate - Pipe Servicing</h3>
+                <p>Certified skills in pipe installation, servicing, and repair following TESDA standards.</p>
+            </div>
+        </div>
+
+        <!-- TESDA - Electrical Installation & Maintenance -->
+        <div class="card">
+            <img src="images/eim.jpg" alt="TESDA EIM">
+            <div class="card-content">
+                <h3>TESDA Certificate - EIM (Electrical Installation & Maintenance)</h3>
+                <p>Qualified in electrical wiring, installation, troubleshooting, and maintenance.</p>
+            </div>
+        </div>
+
+        <!-- TESDA - Auto Mechanic -->
+        <div class="card">
+            <img src="images/auto.jpg" alt="TESDA Auto Mechanic">
+            <div class="card-content">
+                <h3>TESDA Certificate - Auto Mechanic</h3>
+                <p>Certified knowledge in vehicle repair, diagnostics, and automotive servicing.</p>
+            </div>
+        </div>
+
+        <!-- TESDA - SMAW NC I -->
+        <div class="card">
+            <img src="images/smaw.jpg" alt="TESDA SMAW NC I">
+            <div class="card-content">
+                <h3>TESDA Certificate - Shielded Metal Arc Welding (SMAW) NC I</h3>
+                <p>Certified in welding fundamentals, metal cutting, and fabrication techniques.</p>
+            </div>
+        </div>
+
+        <!-- TESDA - Electronics Products Assembly & Servicing NC II -->
+        <div class="card">
+            <img src="images/electronics.jpg" alt="TESDA Electronics NC II">
+            <div class="card-content">
+                <h3>TESDA Certificate - Electronics Products Assembly & Servicing NC II</h3>
+                <p>Certified in assembling, repairing, and servicing consumer electronic products.</p>
+            </div>
+        </div>
+
+        <!-- TESDA - Photovoltaic Systems Installation NC II -->
+        <div class="card">
+            <img src="images/solar.png" alt="TESDA Photovoltaic Systems NC II">
+            <div class="card-content">
+                <h3>TESDA Certificate - Photovoltaic Systems Installation NC II</h3>
+                <p>Certified in solar panel system installation, maintenance, and energy optimization.</p>
+            </div>
+        </div>
+
+        <!-- TESDA - NC I Agriculture -->
+        <div class="card">
+            <img src="images/AGRI.jpg" alt="TESDA NC I Agriculture">
+            <div class="card-content">
+                <h3>Certificate of Competency - NC I Agriculture (2011)</h3>
+                <p>Earned during high school for demonstrating skills in basic agricultural practices and crop care.</p>
+            </div>
+        </div>
+
+        <!-- TESDA - NC II Horticulture & Livestock -->
+        <div class="card">
+            <img src="images/LiveStock.jpg" alt="TESDA NC II Horticulture & Livestock">
+            <div class="card-content">
+                <h3>TESDA NC II - Horticulture & Livestock (2011)</h3>
+                <p>Certified in livestock management, horticulture practices, and sustainable farming methods.</p>
+            </div>
+        </div>
+
+
+
+        <!-- Programming Certificates -->
+        <div class="card">
+            <img src="images/java.png" alt="Java Certificate">
+            <div class="card-content">
+                <h3>Basic Fundamentals of Java</h3>
+                <p>Certificate of completion for mastering Java basics and activities.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/Andriod.png" alt="Android Studio Certificate">
+            <div class="card-content">
+                <h3>Android Studio IDE</h3>
+                <p>Completion certificate for building apps with Android Studio IDE.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/sample-tesda.png" alt="STI Programming Course">
+            <div class="card-content">
+                <h3>STI Munoz Certificate (2019–2021)</h3>
+                <p>Certificate course focused only on programming. Completed 2-year program in Quezon City.</p>
+            </div>
+        </div>
+
+        <!-- CAC Humanities Awards -->
+        <div class="card">
+            <img src="images/cac.jpg" alt="CAC Humanities Award">
+            <div class="card-content">
+                <h3>CAC Humanities Awards (2017)</h3>
+                <p>🏅 Best Music Video • Best Scriptwriter • Best Director • Best in Visual Editing • Team Leader of the
+                    Year</p>
+            </div>
+        </div>
+
+    </section>
+</body>
+
+</html>

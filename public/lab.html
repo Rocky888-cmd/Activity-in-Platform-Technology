@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PLATFORM TECHNOLOGY | Gallery</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #00c4cc, #9336fd);
+      color: #fff;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 30px;
+      background: rgba(26, 26, 26, 0.95);
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    header a.logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #00c4cc;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Heading */
+    .heading {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(0, 0, 0, 0.25);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .heading h3 {
+      font-size: 30px;
+      margin: 0;
+      letter-spacing: 1px;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      padding: 40px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      border-radius: 14px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+      padding: 25px 20px;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.55);
+    }
+
+    .card h3 {
+      font-size: 20px;
+      margin-bottom: 18px;
+      color: #fff;
+    }
+
+    /* Button */
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #00c4cc, #9336fd);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    }
+
+    .btn:hover {
+      background: linear-gradient(135deg, #9336fd, #00c4cc);
+      transform: translateY(-3px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <a  class="logo"><i class="fas fa-graduation-cap"></i> Platform Tech</a>
+    <a href="dashboard.html" style="padding: 5px 10px 5px 10px; border: 2px solid #00c4cc; border-radius: 10%; color:#fff;"><i  id="menu-btn" class="fas fa-bars" ></i></a>
+  </header>
+
+  <!-- Heading -->
+  <section class="heading">
+    <h3>📂 Laboratory Outputs</h3>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <div class="card">
+      <h3>Personal Portfolio</h3>
+      <a class="btn" href="l1.html">Laboratory 1</a>
+    </div>
+
+    <div class="card">
+      <h3>Log In Page</h3>
+      <a class="btn" href="l2.html">Laboratory 2</a>
+    </div>
+
+    <div class="card">
+      <h3>Sign Up Page</h3>
+      <a class="btn" href="l3.html">Laboratory 3</a>
+    </div>
+
+    <div class="card">
+      <h3>Home Page</h3>
+      <a class="btn" href="l4.html">Laboratory 4</a>
+    </div>
+
+    <div class="card">
+      <h3>View Types</h3>
+      <a class="btn" href="l5.html">Laboratory 5</a>
+    </div>
+
+    <div class="card">
+      <h3>Gallery Page</h3>
+      <a class="btn" href="l6.html">Laboratory 6</a>
+    </div>
+
+    <div class="card">
+      <h3>Profile Page</h3>
+      <a class="btn" href="l7.html">Laboratory 7</a>
+    </div>
+
+    <div class="card">
+      <h3>Back to Dashboard</h3>
+      <a class="btn" href="dashboard.html">Home</a>
+    </div>
+  </section>
+</body>
+
+</html>

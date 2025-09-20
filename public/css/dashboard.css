@@ -1,0 +1,195 @@
+/* Base */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(to right, #7800f8, #f700ff);
+  color: #202020;
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  backdrop-filter: blur(12px);
+  background: rgba(15, 15, 35, 0.75);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar .logo {
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.sidebar .logo i {
+  font-size: 40px;
+  color: #00e5ff;
+}
+
+.sidebar .logo h2 {
+  margin-top: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+/* Navigation */
+.sidebar nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar nav ul li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar nav ul li a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  color: #ddd;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.sidebar nav ul li a:hover,
+.sidebar nav ul li a.active {
+  background: rgba(147, 54, 253, 0.25);
+  color: #00e5ff;
+}
+
+/* User Info */
+.user-info {
+  text-align: center;
+  padding: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.user-info img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px solid #00e5ff;
+}
+
+.user-info p {
+  margin: 10px 0;
+  font-weight: bold;
+  color: #fff;
+}
+
+.user-info button {
+  background: linear-gradient(90deg, #2575fc, #6a11cb);
+  border: none;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.user-info button:hover {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  transform: scale(1.05);
+}
+
+/* Main Content */
+.content {
+  margin-left: 250px;
+  padding: 30px;
+  flex: 1;
+}
+
+.welcome-card,
+.info-card {
+  background: rgb(255, 255, 255);
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.welcome-card h1 {
+  font-size: 26px;
+  margin-bottom: 12px;
+  color: #000000;
+}
+
+.info-card h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #000000;
+}
+
+.content p {
+  line-height: 1.6;
+  margin-bottom: 14px;
+  color: #000000;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, #2575fc, #6a11cb);
+  transform: translateY(-2px);
+}
+
+.main-img {
+  max-width: 100%;
+  border-radius: 12px;
+  margin-top: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Burger menu button (mobile) */
+.menu-btn {
+  display: none;
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  font-size: 24px;
+  background: rgba(15, 15, 35, 0.8);
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  z-index: 1001;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .content {
+    margin-left: 0;
+    padding: 70px 20px 20px;
+  }
+}
